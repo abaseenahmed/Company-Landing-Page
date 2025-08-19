@@ -1,0 +1,145 @@
+@media screen and (max-width: 440px) {
+    nav{
+        flex-direction: column;
+        justify-content: center;
+    }
+    nav ul{
+        flex-direction: column;
+        display: none;
+    }
+    nav ul li{
+        margin: 1rem 0px;
+    }
+    .btn{
+        padding: 8px 16px;
+        font-size: .9rem;
+    }
+    .cta{
+        display: none;
+    }
+    .logo img{
+        width: 70px;
+    }
+    .logo span{
+        font-size: 1rem;
+    }
+    .hero{
+        flex-direction: column;
+    }
+    .hero-text h1{
+        font-size: 1.5rem;
+    }
+    .hero-text p{
+        font-size: .9rem;
+        margin: 10px auto;
+        width: 70%;
+    }
+    .hero-text .btn{
+        display: block;
+        width: 80%;
+        margin: 12px auto;
+        padding: 15px 0;
+    }
+    .hero-img{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .box-lg, .box-sm, .box-md{
+        width: 220px;
+        height: 300px;
+        padding: 1rem;
+    }
+    .box-md, .box-sm{
+        height: 200px;
+        padding-top: 2rem;
+        margin: 1rem 0;
+    }
+    .services h1{
+        font-size: 1.7rem;
+    }
+    .services-container{
+        flex-wrap: wrap;
+    }
+    .service{
+        width: auto;
+    }
+    .icons{
+        font-size: 1.2rem;
+    }
+    .key-benefits{
+        flex-direction: column;
+    }
+    .key-benefits img{
+        display: block;
+        width: 100%;
+    }
+    .key-data{
+        text-align: justify;
+    }
+    .key-data h1{
+        font-size: 1.5rem;
+    }
+    .key-data .btn{
+        width: 100%;
+        padding: 16px 0;
+    }
+    .plans h1{
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+    .plan-title{
+        width: 72%;
+        margin: 12px auto;
+    }
+    .plan-container{
+        width: 90%;
+        margin: auto;
+    }
+    .plan{
+        padding: 1rem 10px;
+        flex: auto;
+    }
+    .plan p{
+        font-size: .9rem;
+    }
+    .pro-plan{
+        width: 90%;
+        padding: 1rem;
+    }
+    .pro-plan p{
+        width: 100%;
+        text-align: justify;
+    }
+    .pro-plan .btn{
+        width: 100%;
+        padding: 15px auto;
+    }
+    .companies-integration{
+        flex-direction: column-reverse;
+    }
+    .companies-integration img{
+        display: block;
+        width: 100%;
+        padding-top: 1.5rem;
+        margin-top: 0;
+    }
+    .para h1{
+        font-size: 1.7rem;
+    }
+    .para .btn{
+        width: 100%;
+    }
+    .ideas{
+        width: 100%;
+    }
+    footer{
+        flex-direction: column;
+    }
+    .col{
+        border-bottom: 1px solid white;
+        margin-top: 1rem;
+    }
+    .menu-icon{
+        display: block;
+    }
+}

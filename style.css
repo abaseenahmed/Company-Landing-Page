@@ -1,0 +1,471 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    scroll-behavior: smooth;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    margin: 1rem auto;
+    transform: all 3s ease-in;
+}
+.nav-bg{
+    background-color: rgb(226, 255, 200);
+    margin: 0;
+    width: 100%;
+    padding: 2rem 0;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    color: rgb(12, 54, 60);
+    font-size: 1.5rem;
+}
+.logo img{
+    width: 120px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+}
+ul li a{
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    /* color: rgb(12, 54, 60); */
+    color: rgb(0, 0, 0);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding-bottom: 12px;
+
+}
+ul li a:hover{
+    color: rgb(12, 54, 60);
+    border-bottom: 1px solid rgb(12, 54, 60);
+}
+.btn{
+    background-color: rgb(12, 54, 60);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    font-size: 1rem;
+}
+.btn:hover{
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+nav i{
+    position: absolute;
+    right: 1.5rem;
+    top: 2rem;
+    cursor: pointer;
+    display: none;
+}
+.active{
+    display: block;
+}
+nav .active-btn{
+    display: block;
+}
+.hero-text{
+    text-align: center;
+}
+.hero-text h1{
+    font-size: 4rem;
+    font-weight: 700;
+    color: rgb(43, 42, 42);
+ }
+ .hero-text h1 span{
+    color: rgb(12, 54, 60);
+    font-weight: 600;
+ }
+.hero-text p{
+    font-size: 1.2rem;
+    color: rgb(43, 42, 42);
+    margin: 2rem 0;
+}
+.hero-text button{
+    margin: 1rem 5px;
+}
+.hero-text .btn-light{
+    background-color: white;
+    color: black;
+    box-shadow: 0px 0px 3px rgb(43, 42, 42);
+}
+.hero-text .btn-light:hover{
+    background-color: rgb(12, 54, 60);
+    color: white;
+}
+.ratings{
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+.ratings i{
+    color: rgb(247, 180, 11);
+}
+.ratings p{
+    margin-top: 10px;
+}
+.hero-img{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: -4rem;
+    /* gap: 1rem; */
+}
+.box-lg{
+    height: 360px;
+    width: 280px;
+    background-color: rgb(12, 54, 60);
+    border-radius: 12px;
+}
+.box-md{
+    height: 280px;
+    width: 190px;
+    background-color: rgb(43, 42, 42);
+    border-radius: 12px;
+}
+.box-sm{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(12, 54, 60);
+    border-radius: 12px;
+    color: white;
+    padding: 1rem 10px;
+    padding-top: 3rem;
+}
+.box-lg:nth-child(1){
+    background: url(Images/Aceros\ ACZA®.jfif);
+    background-size: cover;
+}
+
+.box-md-1{
+    padding: 10px;
+    padding-top: 0 1rem;
+    padding-top: 6rem;
+    text-align: center;
+    background-color: aliceblue;
+    border: 2px solid rgb(12, 54, 60);
+    border-radius: 12px;
+    font-size: 1.3rem;
+}
+.box-md-1 i{
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+.box-sm i{
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+.box-sm p{
+    color: aliceblue;
+    font-size: .9rem;
+}
+.box-sm h3{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.box-md-2{
+    padding: 10px;
+    padding-top: 6rem;
+    text-align: center;
+    background-color: rgb(226, 255, 200);
+    font-size: 1.3rem;
+}
+.box-md-2 h3{
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+.box-md-2 i, .box-lg-2 i{
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+.box-lg-2{
+    padding-top: 3rem;
+    text-align: center;
+    color: white;
+}
+.box-lg-2 h3{
+    margin: 1rem 0;
+    font-size: 1.6rem;
+}
+.box-lg-2 li{
+    margin: 1rem;
+    color: rgb(226, 255, 200);
+}
+.services{
+    margin-top: 8rem;
+    padding: 4rem 2rem;
+    background-color: rgb(12, 54, 60);
+}
+.services h1{
+    text-align: center;
+    color: white;
+    font-size: 2.5rem;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+}
+.services p{
+    text-align: center;
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 3rem;
+}
+.services-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+.service{
+    /* border: 2px solid white; */
+    padding: 2rem;
+    border-radius: 12px;
+    width: 30%;
+    text-align: left;
+    background-color: rgb(20, 62, 68);
+}
+.service .icons{
+    font-size: 2rem;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4rem;
+}
+.service h2{
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+.service p{
+    text-align: left;
+    line-height: 22px;
+}
+.key-benefits{
+    padding: 4rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+}
+.key-benefits img{
+    flex: 1;
+    width: 60%;
+}
+.key-data{
+    padding: 0 1.2rem;
+    margin-left: 2rem;
+}
+.key-data h1{
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+.key-data h2{
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: rgb(12, 54, 60);
+    margin: 1rem 0;
+}
+.key-data p{
+    font-size: 1rem;
+    line-height: 1.5;
+    color: rgb(43, 42, 42);
+}
+.key-data button{
+    margin-top: 1rem;
+}
+.plans{
+    padding: 4rem 0;
+    background-color: rgba(0, 0, 0, 0.904);
+    color: white;
+}
+.plans h1{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+.plans .plan-title{
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 3rem;
+}
+.plan-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    margin: 2rem auto;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.plan{
+    background-color: rgb(12, 54, 60);
+    padding: 2rem;
+    flex: 1;
+    border-radius: 12px;
+    box-shadow: 0px 0px 12px rgb(12, 54, 60);
+}
+.plan h3{
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    color: white;
+}
+.plan .detail{
+    font-size: 1rem;
+    color: white;
+    margin-bottom: 2rem;
+    width: 80%;
+}
+.plan h4{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.plan h4 span{
+    font-size: 1.2rem;
+    color: rgb(175, 173, 173);
+}
+.plan button{
+    background-color: transparent;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 500;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin: auto;
+    margin-bottom: 1rem;
+}
+.plan button:hover{
+    background-color: white;
+    color: rgb(12, 54, 60);
+}
+.plan .feature{
+    font-size: 1.3rem;
+    color: white;
+    text-align: center;
+    width: 40%;
+    padding-bottom: 12px;
+    margin: 1rem auto;
+    border-bottom: 1px solid white;
+}
+.plan li{
+    list-style: none;
+    font-size: 1rem;
+    margin: 12px 0;
+}
+.plan li i{
+    color: rgb(247, 180, 11);
+    margin-right: 8px;
+}
+.pro-plan{
+    text-align: center;
+    padding: 2rem;
+    background-color: rgb(12, 54, 60);
+    color: white;
+    margin: 2rem auto;
+    width: 70%;
+    border-radius: 22px;
+}
+.pro-plan button{
+    background-color: rgb(226, 255, 200);
+    color: rgb(12, 54, 60);
+    margin-top: 1rem;
+}
+.companies-integration{
+    padding: 4rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5rem;
+}
+.companies-integration img{
+    width: 50%;
+    margin: 0 auto;
+    /* border: 2px solid rgb(12, 54, 60); */
+    /* display: none; */
+}
+.para h1{
+    font-size: 2.2rem;
+    margin: 1rem 0;
+}
+.para p{
+    font-size: 1.2rem;
+    color: rgb(43, 42, 42);
+    margin-bottom: 2rem;
+}
+.para button{
+    background-color: rgb(226, 255, 200);
+    color: black;
+}
+.ideas{
+    width: 100%;
+    border-radius: 0px;
+    padding: 6rem 2rem;
+    margin-bottom: 0px;
+}
+.ideas h1{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.ideas button{
+    margin: 2rem 0;
+}
+footer{
+    background-color: rgba(0, 0, 0, 0.904);
+    color: white;
+    padding: 4rem 3rem;
+    display: flex;
+    justify-content: space-between;
+}
+footer img{
+    width: 100px;
+}
+.col{
+    flex: 1;
+    margin: 0 1rem;
+}
+
+.col p{
+    margin: 1rem 0;
+}
+
+/* Animations on Sections on Scrolling */
+section {
+  opacity: 0;                 /* hidden */
+  transform: translateY(40px); /* move slightly down */
+  transition: all 1s ease-out; /* smooth animation */
+}
+
+section.show {
+  opacity: 1;                 /* visible */
+  transform: translateY(0);   /* move to normal position */
+}
+
+.service {
+    opacity: 0;
+    transform: scaleX(0); /* hidden (squished) */
+    transition: all 0.8s ease;
+}
+
+.service.boxAnim {
+    opacity: 1;
+    transform: scaleX(1); /* expands to normal */
+}
